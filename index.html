@@ -9,7 +9,7 @@
   <meta name="description" content="Riya Dakshesh Modi CV page">
 
   <title>My CV</title>
-  <meta content="Riya Modi, Artificial Intelligence, VILNIUS TECH, Python, C++, Generative AI, UX/UI" name="keywords">
+  <meta name="keywords" content="Riya Modi, Artificial Intelligence, VILNIUS TECH, Python, C++, Generative AI, UX/UI">
 
   <!-- Favicons -->
   <link href="assets/img/favicon1.png" rel="icon">
@@ -17,8 +17,10 @@
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -30,13 +32,17 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
 
-  <!-- =======================================================
-  * Template Name: MyResume
-  * Template URL: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/
-  * Updated: Jun 29 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <!-- Custom CSS File -->
+  <link href="assets/css/custom.css" rel="stylesheet">
+
+  <!-- Template Information -->
+  <!--
+  Template Name: MyResume
+  Template URL: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/
+  Updated: Jun 29 2024
+  Bootstrap Version: 5.3.3
+  Author: BootstrapMade.com
+  -->
 </head>
 
 <body class="index-page">
@@ -46,14 +52,67 @@
 
     <i class="header-toggle d-xl-none bi bi-list"></i>
 
+    <!-- Navigation Menu -->
     <nav id="navmenu" class="navmenu">
       <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i><span>Home</span></a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i><span>About</span></a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i><span>Resume</span></a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i><span>Portfolio</span></a></li>
-        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i><span>Services</span></a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span></a></li>
+
+        <li>
+          <a href="#hero" class="active">
+            <i class="bi bi-house navicon"></i>
+            <span>Home</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#about">
+            <i class="bi bi-person navicon"></i>
+            <span>About</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#skills">
+            <i class="bi bi-bar-chart navicon"></i>
+            <span>Skills</span>
+          </a>
+        </li>
+
+        <!-- Skill Progress Navigation -->
+        <li>
+          <a href="#skill-progress">
+            <i class="bi bi-bar-chart navicon"></i>
+            <span>Skill Progress</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#resume">
+            <i class="bi bi-file-earmark-text navicon"></i>
+            <span>Resume</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#portfolio">
+            <i class="bi bi-images navicon"></i>
+            <span>Portfolio</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#services">
+            <i class="bi bi-hdd-stack navicon"></i>
+            <span>Services</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="#contact">
+            <i class="bi bi-envelope navicon"></i>
+            <span>Contact</span>
+          </a>
+        </li>
+
       </ul>
     </nav>
 
@@ -71,8 +130,11 @@
             <h2>Riya Dakshesh Modi</h2>
 
             <p>
-              I'm <span class="typed"
-                data-typed-items="Artificial Intelligence Student, AI Enthusiast, Aspiring AI Engineer">Artificial Intelligence Student</span>
+              I'm
+              <span class="typed"
+                data-typed-items="Artificial Intelligence Student, AI Enthusiast, Aspiring AI Engineer">
+                Artificial Intelligence Student
+              </span>
               <span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span>
             </p>
 
@@ -183,6 +245,7 @@
 
           <div class="col-lg-6">
 
+            <!-- Python -->
             <div class="progress">
               <span class="skill"><span>Python</span> <i class="val">70%</i></span>
               <div class="progress-bar-wrap">
@@ -190,6 +253,7 @@
               </div>
             </div>
 
+            <!-- C++ -->
             <div class="progress">
               <span class="skill"><span>C++</span> <i class="val">70%</i></span>
               <div class="progress-bar-wrap">
@@ -197,6 +261,7 @@
               </div>
             </div>
 
+            <!-- HTML -->
             <div class="progress">
               <span class="skill"><span>HTML</span> <i class="val">70%</i></span>
               <div class="progress-bar-wrap">
@@ -204,6 +269,7 @@
               </div>
             </div>
 
+            <!-- CSS -->
             <div class="progress">
               <span class="skill"><span>CSS</span> <i class="val">65%</i></span>
               <div class="progress-bar-wrap">
@@ -215,6 +281,7 @@
 
           <div class="col-lg-6">
 
+            <!-- MATLAB -->
             <div class="progress">
               <span class="skill"><span>MATLAB</span> <i class="val">60%</i></span>
               <div class="progress-bar-wrap">
@@ -222,6 +289,7 @@
               </div>
             </div>
 
+            <!-- Machine Learning -->
             <div class="progress">
               <span class="skill"><span>Machine Learning</span> <i class="val">65%</i></span>
               <div class="progress-bar-wrap">
@@ -229,6 +297,7 @@
               </div>
             </div>
 
+            <!-- Generative AI -->
             <div class="progress">
               <span class="skill"><span>Generative AI &amp; LLMs</span> <i class="val">65%</i></span>
               <div class="progress-bar-wrap">
@@ -236,6 +305,7 @@
               </div>
             </div>
 
+            <!-- UI/UX -->
             <div class="progress">
               <span class="skill"><span>UI/UX Design</span> <i class="val">70%</i></span>
               <div class="progress-bar-wrap">
@@ -251,14 +321,6 @@
 
     </section>
     <!-- End Skills Section -->
-    
-    <li>
-  <a href="#skill-progress">
-    <i class="bi bi-bar-chart navicon"></i>
-    <span>Skill Progress</span>
-  </a>
-</li>
-    <!-- Skill Progress Section -->
 <section id="skill-progress" class="skill-progress section">
 
   <div class="container section-title">
