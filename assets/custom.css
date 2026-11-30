@@ -262,3 +262,129 @@
   }
 
 }
+/* ==============================
+   LAB 11 - CONTACT FORM
+================================ */
+
+.contact-form {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.contact-form .form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.contact-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-form input:focus {
+  outline: none;
+  border-color: #149ddd;
+}
+
+.contact-form input.invalid {
+  border: 2px solid red;
+}
+
+.contact-form input.valid {
+  border: 2px solid green;
+}
+
+.error-message {
+  color: red;
+  font-size: 13px;
+  margin-top: 5px;
+  min-height: 16px;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.form-buttons button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* Submit button */
+
+#submitBtn {
+  background-color: #149ddd;
+  color: white;
+}
+
+#submitBtn:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Clear button */
+
+#clearBtn {
+  background-color: #444;
+  color: white;
+}
+
+#clearBtn:hover {
+  background-color: #222;
+}
+
+/* Submitted information */
+
+#formOutput {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f2f2f2;
+  color: #222;
+  display: none;
+}
+
+#formOutput p {
+  margin: 8px 0;
+}
+
+/* Average rating */
+
+#averageOutput {
+  margin-top: 15px;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  background-color: #e8f4ff;
+  color: #222;
+  display: none;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .form-buttons {
+    flex-direction: column;
+  }
+
+  .form-buttons button {
+    width: 100%;
+  }
+}
