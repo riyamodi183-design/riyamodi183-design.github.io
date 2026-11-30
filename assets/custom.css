@@ -262,129 +262,175 @@
   }
 
 }
-/* ==============================
-   LAB 11 - CONTACT FORM
-================================ */
+/* ==========================================
+   LAB 11 - MODERN CONTACT FORM
+========================================== */
 
+/* Contact section */
+#contact {
+    padding: 60px 20px;
+}
+
+/* Form container */
 .contact-form {
-  max-width: 700px;
-  margin: 0 auto;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
 }
 
+/* Form groups */
 .contact-form .form-group {
-  margin-bottom: 20px;
-  display: flex;
-  flex-direction: column;
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
 }
 
+/* Labels */
 .contact-form label {
-  margin-bottom: 8px;
-  font-weight: 600;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
 }
 
+/* Input fields */
 .contact-form input {
-  padding: 12px;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  font-size: 15px;
-  width: 100%;
-  box-sizing: border-box;
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    background-color: #fafafa;
+    font-size: 14px;
+    color: #333;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
 }
 
+/* Focus effect */
 .contact-form input:focus {
-  outline: none;
-  border-color: #149ddd;
+    outline: none;
+    border-color: #149ddd;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(20, 157, 221, 0.12);
 }
 
-.contact-form input.invalid {
-  border: 2px solid red;
-}
-
+/* Valid input */
 .contact-form input.valid {
-  border: 2px solid green;
+    border-color: #198754;
 }
 
+/* Invalid input */
+.contact-form input.invalid {
+    border-color: #dc3545;
+    background-color: #fff8f8;
+}
+
+/* Error messages */
 .error-message {
-  color: red;
-  font-size: 13px;
-  margin-top: 5px;
-  min-height: 16px;
+    color: #dc3545;
+    font-size: 12px;
+    margin-top: 6px;
 }
 
+/* Rating inputs */
+#rating1,
+#rating2,
+#rating3 {
+    max-width: 180px;
+}
+
+/* Buttons container */
 .form-buttons {
-  display: flex;
-  gap: 12px;
-  margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
 }
 
+/* Buttons */
 .form-buttons button {
-  padding: 12px 25px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 15px;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
 
 /* Submit button */
-
 #submitBtn {
-  background-color: #149ddd;
-  color: white;
+    background-color: #149ddd;
+    color: white;
 }
 
+#submitBtn:hover:not(:disabled) {
+    background-color: #117eaf;
+    transform: translateY(-2px);
+}
+
+/* Disabled submit */
 #submitBtn:disabled {
-  background-color: #999;
-  cursor: not-allowed;
-  opacity: 0.6;
+    background-color: #a5b8c2;
+    cursor: not-allowed;
+    opacity: 0.7;
 }
 
 /* Clear button */
-
 #clearBtn {
-  background-color: #444;
-  color: white;
+    background-color: #e9ecef;
+    color: #333;
 }
 
 #clearBtn:hover {
-  background-color: #222;
+    background-color: #d6dbe0;
+    transform: translateY(-2px);
 }
 
 /* Submitted information */
-
 #formOutput {
-  margin-top: 30px;
-  padding: 20px;
-  border-radius: 8px;
-  background-color: #f2f2f2;
-  color: #222;
-  display: none;
-}
-
-#formOutput p {
-  margin: 8px 0;
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #149ddd;
+    border-radius: 10px;
+    color: #333;
+    display: none;
 }
 
 /* Average rating */
-
 #averageOutput {
-  margin-top: 15px;
-  padding: 15px;
-  font-size: 18px;
-  font-weight: bold;
-  border-radius: 8px;
-  background-color: #e8f4ff;
-  color: #222;
-  display: none;
+    max-width: 750px;
+    margin: 15px auto;
+    padding: 20px;
+    background-color: #e8f4ff;
+    border-radius: 10px;
+    color: #176b91;
+    font-size: 18px;
+    font-weight: 600;
+    display: none;
 }
 
-/* Responsive */
-
+/* Mobile responsive */
 @media (max-width: 600px) {
-  .form-buttons {
-    flex-direction: column;
-  }
+    .contact-form {
+        padding: 22px;
+    }
 
-  .form-buttons button {
-    width: 100%;
-  }
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons button {
+        width: 100%;
+    }
+
+    #rating1,
+    #rating2,
+    #rating3 {
+        max-width: 100%;
+    }
 }
