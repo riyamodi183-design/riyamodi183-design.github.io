@@ -1,6 +1,11 @@
-/* ==============================
-   HOME PAGE FONT COLORS
-================================ */
+/* ==========================================
+   HOME PAGE
+========================================== */
+
+/* Black background for the first page */
+#hero {
+  background: #000000 !important;
+}
 
 /* Name */
 #hero h2 {
@@ -10,7 +15,7 @@
 
 /* Subtitle */
 #hero p {
-  color: #263445 !important;
+  color: #ffffff !important;
 }
 
 /* Animated text */
@@ -19,7 +24,7 @@
   font-weight: 500;
 }
 
-/* Typed cursor */
+/* Animated cursor */
 #hero .typed-cursor {
   color: #149ddd !important;
 }
@@ -34,15 +39,16 @@
   color: #149ddd !important;
 }
 
-/* ==============================
+
+/* ==========================================
    SKILL PROGRESS SECTION
-================================ */
+========================================== */
 
 .skill-progress {
   background: #f5f8fc;
 }
 
-/* Dashboard cards */
+/* Dashboard layout */
 .skill-dashboard {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -50,6 +56,7 @@
   margin-bottom: 30px;
 }
 
+/* Dashboard cards */
 .dashboard-card {
   background: #ffffff;
   padding: 25px;
@@ -65,11 +72,15 @@
 }
 
 .dashboard-card p {
-  color: #555;
+  color: #555555;
   margin: 0;
 }
 
-/* XP section */
+
+/* ==========================================
+   XP PROGRESS BAR
+========================================== */
+
 .xp-section {
   background: #ffffff;
   padding: 25px;
@@ -102,7 +113,11 @@
   font-weight: 600;
 }
 
-/* Statistics */
+
+/* ==========================================
+   SKILL STATISTICS
+========================================== */
+
 .skill-statistics {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -128,7 +143,11 @@
   margin: 0;
 }
 
-/* Kanban board */
+
+/* ==========================================
+   KANBAN BOARD
+========================================== */
+
 .kanban-title {
   margin-top: 25px;
   font-weight: 700;
@@ -141,6 +160,7 @@
   margin-top: 25px;
 }
 
+/* Kanban columns */
 .kanban-column {
   padding: 20px;
   border-radius: 12px;
@@ -152,20 +172,26 @@
   font-weight: 700;
 }
 
-/* Column backgrounds */
+/* Planned column */
 .kanban-column.planned {
   background: #eaf2ff;
 }
 
+/* In Progress column */
 .kanban-column.in-progress {
   background: #fff4df;
 }
 
+/* Completed column */
 .kanban-column.completed {
   background: #e6f7ee;
 }
 
-/* Skill cards */
+
+/* ==========================================
+   SKILL CARDS
+========================================== */
+
 .skill-card {
   background: #ffffff;
   padding: 15px;
@@ -175,6 +201,7 @@
   transition: 0.3s;
 }
 
+/* Card hover effect */
 .skill-card:hover {
   transform: translateY(-4px);
 }
@@ -184,6 +211,7 @@
   margin-bottom: 10px;
 }
 
+/* Skill status label */
 .skill-card span {
   display: inline-block;
   padding: 5px 10px;
@@ -193,17 +221,21 @@
   margin-bottom: 10px;
 }
 
+/* XP points */
 .skill-card p {
   margin: 0;
   color: #149ddd;
   font-weight: 600;
 }
 
-/* ==============================
-   RESPONSIVE DESIGN
-================================ */
 
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+/* Tablets */
 @media (max-width: 992px) {
+
   .skill-dashboard {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -211,9 +243,12 @@
   .kanban-board {
     grid-template-columns: 1fr;
   }
+
 }
 
+/* Mobile phones */
 @media (max-width: 576px) {
+
   .skill-dashboard {
     grid-template-columns: 1fr;
   }
@@ -225,4 +260,5 @@
   #hero h2 {
     font-size: 28px;
   }
+
 }
