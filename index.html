@@ -17,10 +17,9 @@
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Raleway:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -77,10 +76,9 @@
           </a>
         </li>
 
-        <!-- Skill Progress Navigation -->
         <li>
           <a href="#skill-progress">
-            <i class="bi bi-bar-chart navicon"></i>
+            <i class="bi bi-graph-up-arrow navicon"></i>
             <span>Skill Progress</span>
           </a>
         </li>
@@ -321,149 +319,208 @@
 
     </section>
     <!-- End Skills Section -->
-<section id="skill-progress" class="skill-progress section">
 
-  <div class="container section-title">
-    <h2>My Skill Progress</h2>
-    <p>Track my technical skills, experience points, and learning progress.</p>
-  </div>
 
-  <div class="container">
+    <!-- Skill Progress Section -->
+    <section id="skill-progress" class="skill-progress section">
 
-    <!-- Top Information -->
-    <div class="skill-dashboard">
-
-      <div class="dashboard-card">
-        <h4>Artificial Intelligence Student</h4>
-        <p>Learning Track</p>
+      <div class="container section-title" data-aos="fade-up">
+        <h2>My Skill Progress</h2>
+        <p>Track my technical skills, experience points, and learning progress.</p>
       </div>
 
-      <div class="dashboard-card">
-        <h4>320 XP</h4>
-        <p>Total Experience</p>
-      </div>
+      <div class="container">
 
-      <div class="dashboard-card">
-        <h4>Level 4</h4>
-        <p>Professional</p>
-      </div>
+        <!-- Dashboard Cards -->
+        <div class="skill-dashboard row g-3 mb-4">
 
-      <div class="dashboard-card">
-        <h4>Rank #1</h4>
-        <p>Current Rank</p>
-      </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="dashboard-card h-100 p-4 text-center">
+              <i class="bi bi-mortarboard fs-2"></i>
+              <h4>AI Student</h4>
+              <p>Learning Track</p>
+            </div>
+          </div>
 
-    </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="dashboard-card h-100 p-4 text-center">
+              <i class="bi bi-star fs-2"></i>
+              <h4>320 XP</h4>
+              <p>Total Experience</p>
+            </div>
+          </div>
 
-    <!-- XP Progress Bar -->
-    <div class="xp-section">
-      <h4>Progress to Next Level</h4>
+          <div class="col-md-6 col-lg-3">
+            <div class="dashboard-card h-100 p-4 text-center">
+              <i class="bi bi-trophy fs-2"></i>
+              <h4>Level 4</h4>
+              <p>Current Level</p>
+            </div>
+          </div>
 
-      <div class="xp-bar">
-        <div class="xp-fill"></div>
-      </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="dashboard-card h-100 p-4 text-center">
+              <i class="bi bi-award fs-2"></i>
+              <h4>Rank #1</h4>
+              <p>Current Rank</p>
+            </div>
+          </div>
 
-      <p>320 / 500 XP</p>
-    </div>
-
-    <!-- Statistics -->
-    <div class="skill-statistics">
-
-      <div class="stat-card">
-        <h3>8</h3>
-        <p>Total Skills</p>
-      </div>
-
-      <div class="stat-card">
-        <h3>3</h3>
-        <p>Completed Skills</p>
-      </div>
-
-      <div class="stat-card">
-        <h3>37.5%</h3>
-        <p>Completion Rate</p>
-      </div>
-
-    </div>
-
-    <!-- Skill Kanban Board -->
-    <h3 class="kanban-title">Skill Kanban Board</h3>
-    <p>Manage and track my technical skills by progress status.</p>
-
-    <div class="kanban-board">
-
-      <!-- Planned -->
-      <div class="kanban-column planned">
-        <h4>📋 Planned</h4>
-
-        <div class="skill-card">
-          <h5>Machine Learning</h5>
-          <span>Planned</span>
-          <p>30 XP</p>
         </div>
 
-        <div class="skill-card">
-          <h5>Deep Learning</h5>
-          <span>Planned</span>
-          <p>40 XP</p>
+
+        <!-- XP Progress -->
+        <div class="xp-section p-4 mb-4">
+
+          <div class="d-flex justify-content-between align-items-center mb-2">
+            <h4 class="mb-0">Progress to Next Level</h4>
+            <strong>64%</strong>
+          </div>
+
+          <div class="xp-bar"
+               style="width: 100%; height: 24px; background-color: #e6e9f0; border-radius: 20px; overflow: hidden;">
+
+            <div class="xp-fill"
+                 style="width: 64%; height: 100%; background: linear-gradient(90deg, #149ddd, #2d8bff); border-radius: 20px;">
+            </div>
+
+          </div>
+
+          <div class="d-flex justify-content-between mt-2">
+            <span>320 XP</span>
+            <span>500 XP</span>
+          </div>
+
+          <p class="mt-2 mb-0">180 XP remaining until the next level.</p>
+
         </div>
 
-        <div class="skill-card">
-          <h5>Cloud Computing</h5>
-          <span>Planned</span>
-          <p>50 XP</p>
+
+        <!-- Statistics -->
+        <div class="skill-statistics row g-3 mb-5">
+
+          <div class="col-md-4">
+            <div class="stat-card p-4 text-center h-100">
+              <h3>8</h3>
+              <p>Total Skills</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="stat-card p-4 text-center h-100">
+              <h3>3</h3>
+              <p>Completed Skills</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="stat-card p-4 text-center h-100">
+              <h3>37.5%</h3>
+              <p>Completion Rate</p>
+            </div>
+          </div>
+
+        </div>
+
+
+        <!-- Skill Kanban Board -->
+        <div class="mb-3">
+          <h3 class="kanban-title">Skill Kanban Board</h3>
+          <p>Manage and track my technical skills by progress status.</p>
+        </div>
+
+        <div class="kanban-board row g-4">
+
+          <!-- Planned -->
+          <div class="col-lg-4">
+            <div class="kanban-column planned p-3 h-100">
+
+              <h4 class="mb-3">
+                <i class="bi bi-clipboard"></i> Planned
+              </h4>
+
+              <div class="skill-card p-3 mb-3">
+                <h5>Machine Learning</h5>
+                <span class="badge bg-secondary">Planned</span>
+                <p class="mt-2 mb-0">30 XP</p>
+              </div>
+
+              <div class="skill-card p-3 mb-3">
+                <h5>Deep Learning</h5>
+                <span class="badge bg-secondary">Planned</span>
+                <p class="mt-2 mb-0">40 XP</p>
+              </div>
+
+              <div class="skill-card p-3">
+                <h5>Cloud Computing</h5>
+                <span class="badge bg-secondary">Planned</span>
+                <p class="mt-2 mb-0">50 XP</p>
+              </div>
+
+            </div>
+          </div>
+
+
+          <!-- In Progress -->
+          <div class="col-lg-4">
+            <div class="kanban-column in-progress p-3 h-100">
+
+              <h4 class="mb-3">
+                <i class="bi bi-arrow-repeat"></i> In Progress
+              </h4>
+
+              <div class="skill-card p-3 mb-3">
+                <h5>Python</h5>
+                <span class="badge bg-warning text-dark">In Progress</span>
+                <p class="mt-2 mb-0">60 XP</p>
+              </div>
+
+              <div class="skill-card p-3">
+                <h5>C++</h5>
+                <span class="badge bg-warning text-dark">In Progress</span>
+                <p class="mt-2 mb-0">40 XP</p>
+              </div>
+
+            </div>
+          </div>
+
+
+          <!-- Completed -->
+          <div class="col-lg-4">
+            <div class="kanban-column completed p-3 h-100">
+
+              <h4 class="mb-3">
+                <i class="bi bi-check-circle"></i> Completed
+              </h4>
+
+              <div class="skill-card p-3 mb-3">
+                <h5>HTML &amp; CSS</h5>
+                <span class="badge bg-success">Completed</span>
+                <p class="mt-2 mb-0">40 XP</p>
+              </div>
+
+              <div class="skill-card p-3 mb-3">
+                <h5>MATLAB</h5>
+                <span class="badge bg-success">Completed</span>
+                <p class="mt-2 mb-0">30 XP</p>
+              </div>
+
+              <div class="skill-card p-3">
+                <h5>UI/UX Design</h5>
+                <span class="badge bg-success">Completed</span>
+                <p class="mt-2 mb-0">30 XP</p>
+              </div>
+
+            </div>
+          </div>
+
         </div>
 
       </div>
 
-      <!-- In Progress -->
-      <div class="kanban-column in-progress">
-        <h4>🔄 In Progress</h4>
+    </section>
+    <!-- End Skill Progress Section -->
 
-        <div class="skill-card">
-          <h5>Python</h5>
-          <span>In Progress</span>
-          <p>60 XP</p>
-        </div>
-
-        <div class="skill-card">
-          <h5>C++</h5>
-          <span>In Progress</span>
-          <p>40 XP</p>
-        </div>
-
-      </div>
-
-      <!-- Completed -->
-      <div class="kanban-column completed">
-        <h4>✅ Completed</h4>
-
-        <div class="skill-card">
-          <h5>HTML & CSS</h5>
-          <span>Completed</span>
-          <p>40 XP</p>
-        </div>
-
-        <div class="skill-card">
-          <h5>MATLAB</h5>
-          <span>Completed</span>
-          <p>30 XP</p>
-        </div>
-
-        <div class="skill-card">
-          <h5>UI/UX Design</h5>
-          <span>Completed</span>
-          <p>30 XP</p>
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-<!-- End Skill Progress Section -->
 
     <!-- Resume Section -->
     <section id="resume" class="resume section">
@@ -515,6 +572,7 @@
             </div>
 
           </div>
+
 
           <!-- Professional Experience -->
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
