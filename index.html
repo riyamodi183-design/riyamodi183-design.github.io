@@ -871,89 +871,89 @@
 <!-- End Services Section -->
 
     <!-- Contact Section -->
-    <section id="contact" class="contact section">
+<section id="contact" class="contact section">
 
-      <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
+  <div class="container section-title">
+    <h2>Contact</h2>
+    <p>Feel free to contact me or leave your feedback!</p>
+  </div>
+
+  <div class="container">
+
+    <form id="contactForm" class="contact-form">
+
+      <!-- First Name -->
+      <div class="form-group">
+        <label for="firstName">First Name</label>
+        <input type="text" id="firstName" name="firstName" required>
+        <small class="error-message"></small>
       </div>
 
-      <div class="container" data-aos="fade" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-4">
-
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
-              <i class="bi bi-geo-alt flex-shrink-0"></i>
-              <div>
-                <h3>Address</h3>
-                <p>Vilnius, Lithuania</p>
-              </div>
-            </div>
-
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
-              <i class="bi bi-telephone flex-shrink-0"></i>
-              <div>
-                <h3>Phone</h3>
-                <p>+370 66244171</p>
-              </div>
-            </div>
-
-            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
-              <i class="bi bi-envelope flex-shrink-0"></i>
-              <div>
-                <h3>Email Me</h3>
-                <p>riyamodi183@gmail.com</p>
-              </div>
-            </div>
-
-          </div>
-
-
-          <!-- Contact Form -->
-          <div class="col-lg-8">
-
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-
-              <div class="row gy-4">
-
-                <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
-                </div>
-
-                <div class="col-md-6">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
-                </div>
-
-                <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
-                </div>
-
-                <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
-
-                  <button type="submit">Send Message</button>
-                </div>
-
-              </div>
-
-            </form>
-
-          </div>
-          <!-- End Contact Form -->
-
-        </div>
-
+      <!-- Last Name -->
+      <div class="form-group">
+        <label for="lastName">Last Name</label>
+        <input type="text" id="lastName" name="lastName" required>
+        <small class="error-message"></small>
       </div>
 
-    </section>
-    <!-- End Contact Section -->
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Phone -->
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="+370 6xx xxxxx" required>
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Address -->
+      <div class="form-group">
+        <label for="address">Address</label>
+        <input type="text" id="address" name="address" required>
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Rating 1 -->
+      <div class="form-group">
+        <label for="rating1">How would you rate my CV website? (1-10)</label>
+        <input type="number" id="rating1" name="rating1" min="1" max="10" required>
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Rating 2 -->
+      <div class="form-group">
+        <label for="rating2">How easy is the website to navigate? (1-10)</label>
+        <input type="number" id="rating2" name="rating2" min="1" max="10" required>
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Rating 3 -->
+      <div class="form-group">
+        <label for="rating3">How would you rate the design? (1-10)</label>
+        <input type="number" id="rating3" name="rating3" min="1" max="10" required>
+        <small class="error-message"></small>
+      </div>
+
+      <!-- Buttons -->
+      <div class="form-buttons">
+        <button type="submit" id="submitBtn" disabled>Submit</button>
+        <button type="button" id="clearBtn">Clear Form</button>
+      </div>
+
+    </form>
+
+    <!-- Submitted Data -->
+    <div id="formOutput"></div>
+
+    <!-- Average Rating -->
+    <div id="averageOutput"></div>
+
+  </div>
+</section>
 
   </main>
 
