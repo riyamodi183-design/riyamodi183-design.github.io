@@ -263,147 +263,155 @@
 
 }
 /* ==========================================
-   LAB 11 - MODERN CONTACT FORM
+   LAB 11 - CONTACT FORM REDESIGN
 ========================================== */
 
-/* Main contact section */
+/* Contact section */
 #contact {
-    padding: 60px 0;
+    padding: 60px 20px;
 }
 
-/* Form container */
-.contact-form {
-    max-width: 850px;
-    margin: 35px auto;
-    padding: 35px;
-    background: #ffffff;
-    border-radius: 16px;
-    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.08);
-
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px 25px;
-}
-
-/* Individual fields */
-.contact-form .form-group {
+/* Centre the form */
+#contact .container {
     display: flex;
     flex-direction: column;
-    margin: 0;
+    align-items: center;
+}
+
+/* Contact form card */
+#contact form#contactForm.contact-form {
+    width: 100%;
+    max-width: 750px;
+    margin: 35px auto !important;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.09);
+
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+/* Form groups */
+#contact .contact-form .form-group {
+    display: flex !important;
+    flex-direction: column;
+    margin: 0 !important;
+    width: 100%;
 }
 
 /* Labels */
-.contact-form label {
+#contact .contact-form label {
     font-size: 14px;
     font-weight: 600;
     color: #173b4f;
-    margin-bottom: 8px;
+    margin-bottom: 9px;
 }
 
 /* Input fields */
-.contact-form input {
-    width: 100%;
-    padding: 13px 15px;
-    border: 1px solid #dce3e9;
-    border-radius: 8px;
-    background: #f8fafc;
+#contact .contact-form input {
+    width: 100% !important;
+    height: 48px;
+    padding: 12px 15px !important;
+    border: 1px solid #dce4ec !important;
+    border-radius: 9px !important;
+    background: #f7f9fc !important;
+    color: #333 !important;
     font-size: 14px;
-    color: #333;
     box-sizing: border-box;
-    transition: all 0.3s ease;
+    transition: 0.3s;
 }
 
 /* Input focus */
-.contact-form input:focus {
-    outline: none;
-    border-color: #149ddd;
-    background: #ffffff;
+#contact .contact-form input:focus {
+    outline: none !important;
+    border-color: #149ddd !important;
+    background: #ffffff !important;
     box-shadow: 0 0 0 3px rgba(20, 157, 221, 0.12);
 }
 
-/* Valid input */
-.contact-form input.valid {
-    border: 1px solid #198754;
+/* Full-width address */
+#contact .contact-form .form-group:nth-child(5) {
+    grid-column: span 2;
 }
 
-/* Invalid input */
-.contact-form input.invalid {
-    border: 1px solid #dc3545;
-    background: #fff8f8;
+/* Rating questions */
+#contact .contact-form .form-group:nth-child(6),
+#contact .contact-form .form-group:nth-child(7),
+#contact .contact-form .form-group:nth-child(8) {
+    grid-column: span 2;
+}
+
+/* Rating inputs */
+#contact .contact-form input[type="number"] {
+    max-width: 160px;
+}
+
+/* Validation */
+#contact .contact-form input.valid {
+    border: 1px solid #198754 !important;
+}
+
+#contact .contact-form input.invalid {
+    border: 1px solid #dc3545 !important;
+    background: #fff5f5 !important;
 }
 
 /* Error messages */
-.error-message {
+#contact .error-message {
     color: #dc3545;
     font-size: 12px;
     margin-top: 5px;
     min-height: 15px;
 }
 
-/* Address takes full width */
-.contact-form .form-group:nth-child(5) {
-    grid-column: span 2;
-}
-
-/* Rating fields */
-.contact-form .form-group:nth-child(6),
-.contact-form .form-group:nth-child(7),
-.contact-form .form-group:nth-child(8) {
-    grid-column: span 2;
-}
-
-/* Rating inputs */
-#rating1,
-#rating2,
-#rating3 {
-    max-width: 100%;
-}
-
-/* Buttons container */
-.form-buttons {
+/* Buttons */
+#contact .form-buttons {
     grid-column: span 2;
     display: flex;
+    justify-content: center;
     gap: 15px;
     margin-top: 10px;
 }
 
-/* General button styling */
-.form-buttons button {
-    padding: 13px 30px;
-    border: none;
-    border-radius: 8px;
+/* General button style */
+#contact .form-buttons button {
+    padding: 14px 35px !important;
+    border: none !important;
+    border-radius: 9px !important;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: 0.3s;
 }
 
-/* Submit button */
-#submitBtn {
-    background: #149ddd;
-    color: white;
+/* Submit */
+#contact #submitBtn {
+    background: #149ddd !important;
+    color: white !important;
 }
 
-#submitBtn:hover:not(:disabled) {
-    background: #117eaf;
+#contact #submitBtn:hover:not(:disabled) {
+    background: #117eaf !important;
     transform: translateY(-2px);
 }
 
 /* Disabled submit */
-#submitBtn:disabled {
-    background: #aab8c2;
+#contact #submitBtn:disabled {
+    background: #aab8c2 !important;
     cursor: not-allowed;
-    opacity: 0.65;
+    opacity: 0.6;
 }
 
-/* Clear button */
-#clearBtn {
-    background: #173b4f;
-    color: white;
+/* Clear */
+#contact #clearBtn {
+    background: #173b4f !important;
+    color: white !important;
 }
 
-#clearBtn:hover {
-    background: #102b3a;
+#contact #clearBtn:hover {
+    background: #102b3a !important;
     transform: translateY(-2px);
 }
 
@@ -411,37 +419,34 @@
    SUBMITTED INFORMATION
 ========================================== */
 
-#formOutput {
-    max-width: 850px;
-    margin: 30px auto;
+#contact #formOutput {
+    width: 100%;
+    max-width: 750px;
+    margin: 10px auto 20px;
     padding: 30px;
     background: #ffffff;
-    border-radius: 14px;
     border: 1px solid #e5edf2;
+    border-radius: 15px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
     color: #444;
     line-height: 1.8;
     display: none;
 }
 
-#formOutput h3 {
+#contact #formOutput h3 {
     color: #173b4f;
     font-size: 22px;
     font-weight: 700;
     margin-bottom: 20px;
 }
 
-#formOutput p {
-    padding: 9px 0;
+#contact #formOutput p {
+    padding: 10px 0;
     margin: 0;
     border-bottom: 1px solid #edf0f2;
 }
 
-#formOutput p:last-child {
-    border-bottom: none;
-}
-
-#formOutput strong {
+#contact #formOutput strong {
     color: #149ddd;
 }
 
@@ -449,9 +454,10 @@
    AVERAGE RATING
 ========================================== */
 
-#averageOutput {
-    max-width: 850px;
-    margin: 20px auto;
+#contact #averageOutput {
+    width: 100%;
+    max-width: 750px;
+    margin: 10px auto 25px;
     padding: 22px 30px;
     background: #eaf6fc;
     border-left: 5px solid #149ddd;
@@ -468,31 +474,21 @@
 
 @media (max-width: 650px) {
 
-    .contact-form {
-        grid-template-columns: 1fr;
-        padding: 22px;
-        margin: 20px 10px;
+    #contact .contact-form {
+        grid-template-columns: 1fr !important;
+        padding: 25px;
     }
 
-    .contact-form .form-group:nth-child(5),
-    .contact-form .form-group:nth-child(6),
-    .contact-form .form-group:nth-child(7),
-    .contact-form .form-group:nth-child(8) {
-        grid-column: span 1;
+    #contact .contact-form .form-group {
+        grid-column: span 1 !important;
     }
 
-    .form-buttons {
+    #contact .form-buttons {
         grid-column: span 1;
         flex-direction: column;
     }
 
-    .form-buttons button {
+    #contact .form-buttons button {
         width: 100%;
-    }
-
-    #formOutput,
-    #averageOutput {
-        margin: 20px 10px;
-        padding: 20px;
     }
 }
