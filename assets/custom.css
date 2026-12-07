@@ -474,3 +474,142 @@
   }
 
 }
+/* =========================
+   CONTACT FORM DESIGN
+========================= */
+
+.contact-form {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Form groups */
+.contact-form .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #173b4f;
+    font-size: 15px;
+}
+
+/* Input fields */
+.contact-form input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d5dce3;
+    border-radius: 8px;
+    background: #f8fafc;
+    font-size: 15px;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+/* When clicking an input */
+.contact-form input:focus {
+    outline: none;
+    border-color: #149ddd;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(20, 157, 221, 0.12);
+}
+
+/* Validation */
+.contact-form input.valid {
+    border-color: #198754;
+}
+
+.contact-form input.invalid {
+    border-color: #dc3545;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Buttons */
+.contact-form button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    background: #149ddd;
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: #0d6efd;
+    transform: translateY(-2px);
+}
+
+.contact-form button:disabled {
+    background: #aab8c2;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Clear button */
+.contact-form button[type="reset"],
+.contact-form #clearButton {
+    background: #64748b;
+}
+
+.contact-form button[type="reset"]:hover,
+.contact-form #clearButton:hover {
+    background: #475569;
+}
+
+/* Submitted information */
+#formOutput {
+    max-width: 750px;
+    margin: 30px auto 15px;
+    padding: 25px 35px;
+    background: #f8fafc;
+    border-left: 5px solid #149ddd;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+/* Average rating */
+#averageOutput {
+    max-width: 750px;
+    margin: 15px auto;
+    padding: 20px 35px;
+    background: #eaf6fc;
+    border-radius: 10px;
+    color: #173b4f;
+    font-weight: 600;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .contact-form {
+        padding: 20px;
+        margin: 20px 10px;
+    }
+
+    #formOutput,
+    #averageOutput {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+
+    .contact-form button {
+        margin-bottom: 10px;
+    }
+}
