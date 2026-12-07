@@ -262,233 +262,222 @@
   }
 
 }
-/* ==========================================
-   LAB 11 - CONTACT FORM REDESIGN
-========================================== */
+/* =========================
+   CONTACT FORM DESIGN
+========================= */
 
-/* Contact section */
-#contact {
-    padding: 60px 20px;
-}
-
-/* Centre the form */
-#contact .container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-/* Contact form card */
-#contact form#contactForm.contact-form {
-    width: 100%;
-    max-width: 750px;
-    margin: 35px auto !important;
-    padding: 40px;
+.contact.section .contact-form {
+    max-width: 780px;
+    margin: 25px auto 0;
+    padding: 36px 40px;
     background: #ffffff;
-    border-radius: 18px;
-    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.09);
-
-    display: grid !important;
-    grid-template-columns: 1fr 1fr;
-    gap: 22px;
+    border: 1px solid #e6edf3;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(23, 59, 79, 0.06);
 }
 
 /* Form groups */
-#contact .contact-form .form-group {
-    display: flex !important;
-    flex-direction: column;
-    margin: 0 !important;
-    width: 100%;
-}
-
-/* Labels */
-#contact .contact-form label {
-    font-size: 14px;
-    font-weight: 600;
-    color: #173b4f;
-    margin-bottom: 9px;
-}
-
-/* Input fields */
-#contact .contact-form input {
-    width: 100% !important;
-    height: 48px;
-    padding: 12px 15px !important;
-    border: 1px solid #dce4ec !important;
-    border-radius: 9px !important;
-    background: #f7f9fc !important;
-    color: #333 !important;
-    font-size: 14px;
-    box-sizing: border-box;
-    transition: 0.3s;
-}
-
-/* Input focus */
-#contact .contact-form input:focus {
-    outline: none !important;
-    border-color: #149ddd !important;
-    background: #ffffff !important;
-    box-shadow: 0 0 0 3px rgba(20, 157, 221, 0.12);
-}
-
-/* Full-width address */
-#contact .contact-form .form-group:nth-child(5) {
-    grid-column: span 2;
-}
-
-/* Rating questions */
-#contact .contact-form .form-group:nth-child(6),
-#contact .contact-form .form-group:nth-child(7),
-#contact .contact-form .form-group:nth-child(8) {
-    grid-column: span 2;
-}
-
-/* Rating inputs */
-#contact .contact-form input[type="number"] {
-    max-width: 160px;
-}
-
-/* Validation */
-#contact .contact-form input.valid {
-    border: 1px solid #198754 !important;
-}
-
-#contact .contact-form input.invalid {
-    border: 1px solid #dc3545 !important;
-    background: #fff5f5 !important;
-}
-
-/* Error messages */
-#contact .error-message {
-    color: #dc3545;
-    font-size: 12px;
-    margin-top: 5px;
-    min-height: 15px;
-}
-
-/* Buttons */
-#contact .form-buttons {
-    grid-column: span 2;
+.contact.section .contact-form .form-group {
     display: flex;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 10px;
-}
-
-/* General button style */
-#contact .form-buttons button {
-    padding: 14px 35px !important;
-    border: none !important;
-    border-radius: 9px !important;
-    font-size: 14px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-/* Submit */
-#contact #submitBtn {
-    background: #149ddd !important;
-    color: white !important;
-}
-
-#contact #submitBtn:hover:not(:disabled) {
-    background: #117eaf !important;
-    transform: translateY(-2px);
-}
-
-/* Disabled submit */
-#contact #submitBtn:disabled {
-    background: #aab8c2 !important;
-    cursor: not-allowed;
-    opacity: 0.6;
-}
-
-/* Clear */
-#contact #clearBtn {
-    background: #173b4f !important;
-    color: white !important;
-}
-
-#contact #clearBtn:hover {
-    background: #102b3a !important;
-    transform: translateY(-2px);
-}
-
-/* ==========================================
-   SUBMITTED INFORMATION
-========================================== */
-
-#contact #formOutput {
-    width: 100%;
-    max-width: 750px;
-    margin: 10px auto 20px;
-    padding: 30px;
-    background: #ffffff;
-    border: 1px solid #e5edf2;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
-    color: #444;
-    line-height: 1.8;
-    display: none;
-}
-
-#contact #formOutput h3 {
-    color: #173b4f;
-    font-size: 22px;
-    font-weight: 700;
+    flex-direction: column;
+    align-items: stretch;
     margin-bottom: 20px;
 }
 
-#contact #formOutput p {
-    padding: 10px 0;
-    margin: 0;
-    border-bottom: 1px solid #edf0f2;
-}
-
-#contact #formOutput strong {
-    color: #149ddd;
-}
-
-/* ==========================================
-   AVERAGE RATING
-========================================== */
-
-#contact #averageOutput {
-    width: 100%;
-    max-width: 750px;
-    margin: 10px auto 25px;
-    padding: 22px 30px;
-    background: #eaf6fc;
-    border-left: 5px solid #149ddd;
-    border-radius: 10px;
-    color: #173b4f;
-    font-size: 17px;
+/* Labels */
+.contact.section .contact-form label {
+    display: block;
+    margin-bottom: 7px;
     font-weight: 600;
-    display: none;
+    color: #173b4f;
+    font-size: 14.5px;
+    line-height: 1.4;
 }
 
-/* ==========================================
-   RESPONSIVE DESIGN
-========================================== */
+/* Inputs */
+.contact.section .contact-form input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1.5px solid #d5dce3;
+    border-radius: 10px;
+    background: #f8fafc;
+    font-size: 15px;
+    color: #1e293b;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
 
-@media (max-width: 650px) {
+.contact.section .contact-form input::placeholder {
+    color: #94a3b8;
+}
 
-    #contact .contact-form {
-        grid-template-columns: 1fr !important;
-        padding: 25px;
+/* Focus state */
+.contact.section .contact-form input:focus {
+    outline: none;
+    border-color: #149ddd;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(20, 157, 221, 0.14);
+}
+
+/* Validation states */
+.contact.section .contact-form input.valid {
+    border-color: #198754;
+    background: #f9fdfb;
+}
+
+.contact.section .contact-form input.valid:focus {
+    box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.12);
+}
+
+.contact.section .contact-form input.invalid {
+    border-color: #dc3545;
+    background: #fffafa;
+}
+
+.contact.section .contact-form input.invalid:focus {
+    box-shadow: 0 0 0 4px rgba(220, 53, 69, 0.12);
+}
+
+.contact.section .error-message {
+    display: block;
+    color: #dc3545;
+    font-size: 12.5px;
+    font-weight: 500;
+    margin-top: 6px;
+    min-height: 16px;
+}
+
+/* Optional: Arrange ratings neatly in a 3-column grid on desktop */
+.contact.section .ratings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.contact.section .ratings-grid .form-group {
+    margin-bottom: 12px;
+}
+
+.contact.section .contact-form input[type="number"] {
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Button row */
+.contact.section .contact-form .form-actions,
+.contact.section .contact-form button {
+    margin-top: 8px;
+}
+
+.contact.section .contact-form button {
+    padding: 12px 26px;
+    border: none;
+    border-radius: 10px;
+    background: #149ddd;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 12px;
+    transition: all 0.25s ease;
+}
+
+.contact.section .contact-form button:hover:not(:disabled) {
+    background: #0d82ba;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(20, 157, 221, 0.25);
+}
+
+.contact.section .contact-form button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.contact.section .contact-form button:disabled {
+    background: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Clear / Reset button */
+.contact.section .contact-form button[type="reset"],
+.contact.section .contact-form #clearButton {
+    background: #eef2f6;
+    color: #334155;
+    margin-right: 0;
+}
+
+.contact.section .contact-form button[type="reset"]:hover:not(:disabled),
+.contact.section .contact-form #clearButton:hover:not(:disabled) {
+    background: #e2e8f0;
+    color: #0f172a;
+    box-shadow: none;
+}
+
+/* Submitted information card */
+.contact.section #formOutput {
+    max-width: 780px;
+    margin: 28px auto 16px;
+    padding: 26px 32px;
+    background: #ffffff;
+    border: 1px solid #e6edf3;
+    border-left: 5px solid #149ddd;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(23, 59, 79, 0.05);
+    line-height: 1.85;
+    color: #334155;
+}
+
+.contact.section #formOutput h3,
+.contact.section #formOutput h4 {
+    color: #173b4f;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+/* Average rating highlight card */
+.contact.section #averageOutput {
+    max-width: 780px;
+    margin: 16px auto 0;
+    padding: 20px 32px;
+    background: linear-gradient(135deg, #eaf6fc 0%, #f2f9fd 100%);
+    border: 1px solid #cde7f5;
+    border-radius: 14px;
+    color: #173b4f;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .contact.section .ratings-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .contact.section .contact-form {
+        padding: 22px 18px;
+        margin: 15px 8px 0;
+        border-radius: 12px;
     }
 
-    #contact .contact-form .form-group {
-        grid-column: span 1 !important;
+    .contact.section #formOutput,
+    .contact.section #averageOutput {
+        margin: 18px 8px;
+        padding: 20px 18px;
+        border-radius: 12px;
     }
 
-    #contact .form-buttons {
-        grid-column: span 1;
-        flex-direction: column;
-    }
-
-    #contact .form-buttons button {
+    .contact.section .contact-form button {
         width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .contact.section .contact-form button:last-child {
+        margin-bottom: 0;
     }
 }
